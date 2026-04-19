@@ -42,27 +42,6 @@ cd Project_Management
 npm install
 ```
 
-### 3. Configure .env
-Copy `.env.example` to `.env` and fill in:
-```env
-PORT=8000
-MONGODB_URI=mongodb+srv://<user>:<password>@cluster.mongodb.net/projectcamp
-
-ACCESS_TOKEN_SECRET=any_random_long_string_here
-ACCESS_TOKEN_EXPIRY=1d
-REFRESH_TOKEN_SECRET=another_random_long_string
-REFRESH_TOKEN_EXPIRY=10d
-
-CLIENT_URL=http://localhost:5173
-
-# Get free SMTP from https://mailtrap.io (Dev Inboxes)
-SMTP_HOST=sandbox.smtp.mailtrap.io
-SMTP_PORT=587
-SMTP_USER=your_mailtrap_user
-SMTP_PASS=your_mailtrap_pass
-
-NODE_ENV=development
-```
 
 ### 4. Create public/images folder
 ```bash
